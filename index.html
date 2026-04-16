@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caretaker | Student Storage That Moves With You</title>
+    <meta
+      name="description"
+      content="Caretaker helps hostel students store luggage safely during vacations with pickup, secure storage, and delivery near campus."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Caretaker home">
+          <span class="brand-mark"><span class="brand-dot"></span></span>
+          <span class="brand-text">Caretaker</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+        <nav class="site-nav" id="site-nav">
+          <a href="#problem">Problem</a>
+          <a href="#solution">Solution</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="header-actions">
+          <a class="chip-link" href="#booking">Select Campus</a>
+          <a class="ghost-link" href="#booking">Log In</a>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero section">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Storage and logistics for hostel students</p>
+            <h1>Don&apos;t Carry Your Life Back Home Every Vacation</h1>
+            <p class="hero-text">
+              Safe, affordable student storage with pickup and delivery, built for semester breaks,
+              hostel move-outs, and students studying away from home.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#booking">Book Storage Now</a>
+              <a class="button button-secondary" href="#how-it-works">Get Started</a>
+            </div>
+            <div class="hero-proof">
+              <div>
+                <strong>2,500+</strong>
+                <span>student pickups handled</span>
+              </div>
+              <div>
+                <strong>24/7</strong>
+                <span>CCTV and access control</span>
+              </div>
+              <div>
+                <strong>48 hrs</strong>
+                <span>average pickup window</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="visual-backdrop"></div>
+            <div class="visual-panel visual-panel-main hero-spline-card">
+              <div class="panel-top hero-spline-badges">
+                <span class="badge badge-live">Pickup slots open</span>
+                <span class="badge badge-soft">Summer break 2026</span>
+              </div>
+
+              <div class="hero-spline-stage" aria-label="Interactive Caretaker storage animation">
+                <spline-viewer
+                  class="hero-spline-viewer"
+                  url="https://prod.spline.design/miMGqGiOnwSq4n5N/scene.splinecode"
+                ></spline-viewer>
+              </div>
+
+              <div class="hero-spline-caption">
+                <span>Interactive storage preview</span>
+                <strong>Drag the scene to explore the Caretaker flow</strong>
+              </div>
+            </div>
+            <div class="floating-card floating-card-left">
+              <span class="floating-label">Tracked inventory</span>
+              <strong>Every item tagged on pickup</strong>
+              <p>Photo logs, digital receipts, and clear return scheduling.</p>
+            </div>
+            <div class="floating-card floating-card-right">
+              <span class="floating-label">Near campus</span>
+              <strong>Storage hubs in student zones</strong>
+              <p>Fast pickup routes for universities and hostels nearby.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section trust-strip reveal">
+          <div class="trust-card">
+            <span class="trust-label">Popular around</span>
+            <strong>Delhi University</strong>
+          </div>
+          <div class="trust-card">
+            <span class="trust-label">Popular around</span>
+            <strong>Christ University</strong>
+          </div>
+          <div class="trust-card">
+            <span class="trust-label">Popular around</span>
+            <strong>Manipal</strong>
+          </div>
+          <div class="trust-card">
+            <span class="trust-label">Popular around</span>
+            <strong>SRM University</strong>
+          </div>
+        </section>
+
+        <section class="section story-section" id="problem">
+          <div class="section-heading reveal">
+            <p class="eyebrow">The problem</p>
+            <h2>Students lose time, money, and peace of mind every vacation</h2>
+            <p>
+              Hostel move-out rules are strict, travel is tiring, and last-minute storage options
+              are either expensive or unreliable.
+            </p>
+          </div>
+          <div class="problem-grid">
+            <article class="info-card reveal">
+              <span class="icon-shell">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5" />
+                </svg>
+              </span>
+              <h3>Forced hostel move-outs</h3>
+              <p>
+                Students often have only a short notice period to clear their rooms before semester
+                or summer breaks.
+              </p>
+            </article>
+            <article class="info-card reveal">
+              <span class="icon-shell">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 16l5-5 4 4 7-7M14 8h6v6" />
+                </svg>
+              </span>
+              <h3>Long-distance luggage stress</h3>
+              <p>
+                Suitcases, bedding, books, and daily essentials are hard to carry across buses,
+                trains, flights, and hometown transfers.
+              </p>
+            </article>
+            <article class="info-card reveal">
+              <span class="icon-shell">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v18M6 7h8a3 3 0 010 6H9a3 3 0 000 6h9" />
+                </svg>
+              </span>
+              <h3>Bad alternatives</h3>
+              <p>
+                Friends&apos; rooms, random rentals, and short-term warehouses are not built for
+                students or budget-friendly seasonal storage.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section solution-section" id="solution">
+          <div class="solution-layout">
+            <div class="solution-visual reveal">
+              <div class="facility-card">
+                <div class="facility-row">
+                  <span class="status-dot"></span>
+                  <p>Facility active and monitored</p>
+                </div>
+                <div class="facility-meter"><div class="meter-fill"></div></div>
+                <div class="facility-stats">
+                  <div>
+                    <strong>100%</strong>
+                    <span>items barcoded</span>
+                  </div>
+                  <div>
+                    <strong>3 months</strong>
+                    <span>flexible storage window</span>
+                  </div>
+                </div>
+                <div class="facility-shelf">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+            <div class="solution-copy reveal">
+              <p class="eyebrow">The solution</p>
+              <h2>Caretaker handles the heavy lifting from hostel gate to safe storage</h2>
+              <p>
+                We built a storage service around how students actually move: short breaks,
+                limited budgets, and no time to manage logistics alone.
+              </p>
+              <div class="solution-points">
+                <div>
+                  <strong>Secure storage near campus</strong>
+                  <span>Dedicated student storage hubs with monitored access and organized shelving.</span>
+                </div>
+                <div>
+                  <strong>Doorstep pickup and delivery</strong>
+                  <span>We collect from your hostel and bring everything back when the term starts.</span>
+                </div>
+                <div>
+                  <strong>Flexible 1 to 3 month duration</strong>
+                  <span>Choose the exact storage period that matches your vacation calendar.</span>
+                </div>
+                <div>
+                  <strong>Student-friendly pricing</strong>
+                  <span>Simple plans for luggage, room essentials, and full move-out storage.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="how-it-works">
+          <div class="section-heading reveal">
+            <p class="eyebrow">How it works</p>
+            <h2>A simple four-step flow built for fast hostel move-outs</h2>
+            <p>
+              No complicated logistics. Just book online, hand over your bags, and get them back
+              when you return.
+            </p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card reveal">
+              <span class="step-index">01</span>
+              <h3>Book online</h3>
+              <p>Select your campus, plan, preferred pickup window, and how long you want storage.</p>
+            </article>
+            <article class="step-card reveal">
+              <span class="step-index">02</span>
+              <h3>We pick up your items</h3>
+              <p>Our team arrives at your hostel, verifies your list, and tags every item on the spot.</p>
+            </article>
+            <article class="step-card reveal">
+              <span class="step-index">03</span>
+              <h3>Store safely</h3>
+              <p>Your belongings stay in a secure facility with monitored entry and organized tracking.</p>
+            </article>
+            <article class="step-card reveal">
+              <span class="step-index">04</span>
+              <h3>Deliver back when needed</h3>
+              <p>Choose your return date and we send your items back before hostel check-in starts.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section features-section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Why students choose us</p>
+            <h2>Everything about Caretaker is designed for trust and convenience</h2>
+          </div>
+          <div class="features-layout">
+            <div class="benefit-grid">
+              <article class="benefit-card reveal">
+                <h3>Secure storage with CCTV</h3>
+                <p>Round-the-clock monitoring, verified staff access, and receipt-based handovers.</p>
+              </article>
+              <article class="benefit-card reveal">
+                <h3>Organized inventory system</h3>
+                <p>Each pickup gets tagged, photographed, and listed so your return process stays smooth.</p>
+              </article>
+              <article class="benefit-card reveal">
+                <h3>Pickup and delivery service</h3>
+                <p>No more dragging luggage to train stations or stuffing bags into temporary rooms.</p>
+              </article>
+              <article class="benefit-card reveal">
+                <h3>Student-friendly pricing</h3>
+                <p>Affordable monthly plans that match the amount of stuff you actually need to store.</p>
+              </article>
+              <article class="benefit-card reveal">
+                <h3>Located near campuses</h3>
+                <p>Faster pickup routes and support teams that understand hostel move-out schedules.</p>
+              </article>
+            </div>
+            <aside class="tracking-panel reveal">
+              <div class="tracking-header">
+                <p class="eyebrow">Live item tracking</p>
+                <h3>Check your storage status anytime</h3>
+              </div>
+              <form class="tracking-form" id="tracking-form">
+                <label for="tracking-id">Tracking ID</label>
+                <div class="inline-form">
+                  <input
+                    id="tracking-id"
+                    name="trackingId"
+                    type="text"
+                    placeholder="Try CTK-2048"
+                    autocomplete="off"
+                  />
+                  <button class="button button-primary" type="submit">Track</button>
+                </div>
+              </form>
+              <div class="tracking-result" id="tracking-result" aria-live="polite">
+                <p>Enter a tracking ID to view pickup, storage, and return status.</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section pricing-section" id="pricing">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Pricing</p>
+            <h2>Clear plans for every amount of hostel luggage</h2>
+            <p>Choose a monthly plan and book only for the vacation period you need.</p>
+          </div>
+          <div class="pricing-grid">
+            <article class="price-card reveal">
+              <p class="price-tier">Basic</p>
+              <h3>Small luggage</h3>
+              <p class="price-tag">&#8377;999<span>/month</span></p>
+              <ul class="price-list">
+                <li>Up to 2 bags or suitcases</li>
+                <li>Pickup from hostel gate</li>
+                <li>Photo-tagged inventory</li>
+                <li>Email and SMS updates</li>
+              </ul>
+              <a class="button button-secondary" href="#booking">Check Availability</a>
+            </article>
+            <article class="price-card featured reveal">
+              <p class="price-tier">Standard</p>
+              <h3>Medium storage</h3>
+              <p class="price-tag">&#8377;1,799<span>/month</span></p>
+              <ul class="price-list">
+                <li>Up to 5 bags, bedding, and books</li>
+                <li>Priority pickup slots</li>
+                <li>Flexible 1 to 3 month duration</li>
+                <li>Best fit for most hostel rooms</li>
+              </ul>
+              <a class="button button-primary" href="#booking">Check Availability</a>
+            </article>
+            <article class="price-card reveal">
+              <p class="price-tier">Premium</p>
+              <h3>Full room storage</h3>
+              <p class="price-tag">&#8377;2,999<span>/month</span></p>
+              <ul class="price-list">
+                <li>Bulky items and full room packing</li>
+                <li>Large cartons and appliance support</li>
+                <li>Dedicated return scheduling</li>
+                <li>Ideal for long-distance travel plans</li>
+              </ul>
+              <a class="button button-secondary" href="#booking">Check Availability</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="section testimonials-section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Student reviews</p>
+            <h2>Trusted by students who do not want move-out week chaos</h2>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <p>
+                &quot;I usually travel home by train and carrying winter clothes plus books was
+                miserable. Caretaker picked everything up from my hostel and delivered it back
+                before classes restarted.&quot;
+              </p>
+              <strong>Aryan S.</strong>
+              <span>Second-year engineering student, Bengaluru</span>
+            </article>
+            <article class="testimonial-card reveal">
+              <p>
+                &quot;The tagged inventory gave me a lot of confidence. I could see exactly what was
+                stored and I did not need to beg seniors for extra room space anymore.&quot;
+              </p>
+              <strong>Ritika M.</strong>
+              <span>Design student, Delhi</span>
+            </article>
+            <article class="testimonial-card reveal">
+              <p>
+                &quot;Pricing felt fair, pickup was on time, and getting my things back during hostel
+                reopening was honestly smoother than I expected from a startup.&quot;
+              </p>
+              <strong>Joel P.</strong>
+              <span>MBA student, Chennai</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="section booking-section" id="booking">
+          <div class="booking-layout">
+            <div class="booking-copy reveal">
+              <p class="eyebrow">Book your storage</p>
+              <h2>Reserve a pickup slot before hostel move-out week gets crowded</h2>
+              <p>
+                Fill in your campus and storage needs. We will estimate your plan instantly and
+                confirm pickup timing after submission.
+              </p>
+              <div class="booking-points">
+                <div>
+                  <strong>Campus-based availability</strong>
+                  <span>See service coverage for major student hubs and nearby hostels.</span>
+                </div>
+                <div>
+                  <strong>Instant estimate</strong>
+                  <span>Your total updates as you change plan and storage duration.</span>
+                </div>
+                <div>
+                  <strong>Account ready</strong>
+                  <span>Use your mobile number now and upgrade to a full student login later.</span>
+                </div>
+              </div>
+            </div>
+            <div class="booking-card reveal">
+              <form class="booking-form" id="booking-form">
+                <div class="field-grid">
+                  <label>
+                    Full name
+                    <input type="text" name="name" placeholder="Your name" required />
+                  </label>
+                  <label>
+                    Mobile number
+                    <input type="tel" name="phone" placeholder="+91 98XXXXXX10" required />
+                  </label>
+                </div>
+                <div class="field-grid">
+                  <label>
+                    Campus
+                    <select name="campus" id="campus-select">
+                      <option value="Delhi University North Campus">Delhi University North Campus</option>
+                      <option value="Christ University Bengaluru">Christ University Bengaluru</option>
+                      <option value="Manipal Academy">Manipal Academy</option>
+                      <option value="SRM University Chennai">SRM University Chennai</option>
+                      <option value="Other Campus">Other Campus</option>
+                    </select>
+                  </label>
+                  <label>
+                    Storage plan
+                    <select name="plan" id="plan-select">
+                      <option value="basic">Basic</option>
+                      <option value="standard" selected>Standard</option>
+                      <option value="premium">Premium</option>
+                    </select>
+                  </label>
+                </div>
+                <div class="field-grid">
+                  <label>
+                    Storage duration
+                    <select name="duration" id="duration-select">
+                      <option value="1">1 month</option>
+                      <option value="2" selected>2 months</option>
+                      <option value="3">3 months</option>
+                    </select>
+                  </label>
+                  <label>
+                    Pickup window
+                    <select name="pickupWindow">
+                      <option>Within 24 hours</option>
+                      <option selected>Within 48 hours</option>
+                      <option>Next available slot</option>
+                    </select>
+                  </label>
+                </div>
+                <label>
+                  What are you storing?
+                  <textarea
+                    name="items"
+                    rows="4"
+                    placeholder="Example: 3 suitcases, bedding, books, 1 study chair"
+                  ></textarea>
+                </label>
+                <div class="estimate-box">
+                  <div>
+                    <span class="estimate-label">Estimated total</span>
+                    <strong id="estimate-total">&#8377;3,598</strong>
+                  </div>
+                  <p id="estimate-note">Standard plan for 2 months including pickup and return support.</p>
+                </div>
+                <button class="button button-primary button-wide" type="submit">Book Storage Now</button>
+              </form>
+              <div class="booking-success" id="booking-success" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section faq-section" id="faq">
+          <div class="section-heading reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Questions students usually ask before booking</h2>
+          </div>
+          <div class="faq-list">
+            <article class="faq-item reveal">
+              <button class="faq-question" type="button" aria-expanded="false">Is my stuff safe?</button>
+              <div class="faq-answer">
+                <p>
+                  Yes. Every pickup is tagged, logged, and stored in monitored facilities with
+                  access control, CCTV, and documented handovers.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item reveal">
+              <button class="faq-question" type="button" aria-expanded="false">
+                What items are allowed?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Most luggage, bedding, books, small appliances, and room essentials are allowed.
+                  Hazardous materials, perishables, and illegal items are not accepted.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item reveal">
+              <button class="faq-question" type="button" aria-expanded="false">
+                How long can I store?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  The standard student flow is 1 to 3 months, which fits most semester and summer
+                  vacations. Extended plans can be arranged after review.
+                </p>
+              </div>
+            </article>
+            <article class="faq-item reveal">
+              <button class="faq-question" type="button" aria-expanded="false">
+                What if I need items early?
+              </button>
+              <div class="faq-answer">
+                <p>
+                  You can request an early return through your account or support contact. We will
+                  schedule the earliest available delivery slot for your campus area.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section final-cta reveal">
+          <div>
+            <p class="eyebrow">Ready for a stress-free vacation?</p>
+            <h2>Make your vacations stress-free</h2>
+            <p>Skip the luggage struggle and lock in a secure pickup slot before everyone else does.</p>
+          </div>
+          <a class="button button-primary" href="#booking">Book Now</a>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <a class="brand footer-brand" href="#top">Caretaker</a>
+          <p>Student storage and logistics built for hostel move-outs and vacation breaks.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#solution">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#booking">Book</a>
+          <a href="#faq">Support</a>
+        </div>
+      </footer>
+    </div>
+
+    <script
+      type="module"
+      src="https://unpkg.com/@splinetool/viewer/build/spline-viewer.js"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
